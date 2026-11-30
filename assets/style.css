@@ -202,3 +202,12 @@ mjx-container[display="true"]{margin:.4em 0!important;min-width:min-content}
 .mistake-frame .map-cell.current,.mistake-frame .map-cell.route{outline:3px solid #df8a2c;outline-offset:-3px}
 .graph-diagram text.graph-node-meta{font-size:11px;font-weight:400}
 .demo.mistake-active .grid-editor-table button,.demo.mistake-active .graph-diagram [data-node]{pointer-events:none}
+
+
+/* 顶部标题与左侧课程目录文字对齐 */
+@media(min-width:801px){
+  .mast-inner{max-width:1300px;padding-left:calc(1.5rem + 16px)}
+}
+@media(min-width:1151px){
+  body:has(.layout.has-problem) .mast-inner{max-width:1510px}
+}
